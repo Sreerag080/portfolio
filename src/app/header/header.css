@@ -1,0 +1,16 @@
+header { display: flex; 
+         flex-wrap: wrap; 
+         justify-content: space-between;
+         gap: 12px; 
+         padding: 18px 32px; 
+         background: #172033; 
+         color: white; }
+nav { 
+    display: flex; 
+    gap: 24px; }
+a { 
+    color: #c9d2ea; 
+    text-decoration: none; }
+a:hover, a.active { 
+    color: white; 
+    border-bottom: 2px solid #7f9cff; }

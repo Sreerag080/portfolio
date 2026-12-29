@@ -1,0 +1,10 @@
+<h2>Contact</h2>
+<form [formGroup]="form" (ngSubmit)="send()">
+  <p><input formControlName="email" placeholder="Your email"></p>
+  <p><textarea formControlName="message" placeholder="Message"></textarea></p>
+  <button type="submit" [disabled]="form.invalid">Send</button>
+</form>
+
+@if (sent()) {
+  <p>Thanks! Your form works.</p>
+}

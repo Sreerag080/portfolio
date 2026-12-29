@@ -1,1 +1,9 @@
-/* You can add global styles to this file, and also import other style files */
+:root { --ink: #172033; --muted: #5b6478; --accent: #2f55d4; }
+
+body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #f3f5fa; color: var(--ink); line-height: 1.6; }
+
+main { max-width: 900px; margin: auto; padding: 48px 24px; }
+h1 { font-size: 3rem; margin: 0; }
+h1 + p { font-size: 1.25rem; color: var(--muted); margin-top: 0; }
+h2 { margin-top: 48px; }
