@@ -1,0 +1,47 @@
+.orbit { 
+    --r: min(130px, 32vw); 
+    position: relative; 
+    height: 360px;
+    display: grid; 
+    place-items: center; }
+strong { 
+    display: grid; 
+    place-items: center; 
+    width: 110px; 
+    height: 110px;
+    border-radius: 50%; 
+    background: #2f55d4; 
+    color: white; }
+ul { 
+    list-style: none; 
+    margin: 0; 
+    padding: 0; }
+li { 
+    position: absolute; 
+    top: calc(50% - 38px); 
+    left: calc(50% - 38px);
+    width: 76px; height: 76px; 
+    border-radius: 50%; background: white;
+    display: flex; 
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center; 
+    font-size: .7rem; 
+    text-align: center;
+    line-height: 1.1; 
+    box-shadow: 0 6px 16px #17203322;
+    transform: rotate(var(--a)) translateX(var(--r)) rotate(calc(-1 * var(--a)));
+    animation: orbit 20s linear infinite; }
+.orbit:hover li { 
+    animation-play-state: paused; }
+li:hover { 
+    box-shadow: 0 0 20px #2f55d488; }
+
+strong { position: absolute; top: calc(50% - 55px); left: calc(50% - 55px); }
+
+@keyframes orbit {
+  from { transform: rotate(var(--a)) translateX(var(--r))
+         rotate(calc(-1 * var(--a))); }
+  to { transform: rotate(calc(var(--a) + 360deg)) translateX(var(--r))
+       rotate(calc(-360deg - var(--a))); }
+}

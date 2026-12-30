@@ -1,0 +1,12 @@
+<h2>Skills</h2>
+<div class="orbit">
+  <strong>My Skills</strong>
+  <ul>
+    @for (skill of skills; track skill.name) {
+      <li [style.--a]="$index * 360 / skills.length + 'deg'">
+        <img [src]="skill.image" alt="" width="40" height="40">
+        <span>{{ skill.name }}</span>
+      </li>
+    }
+  </ul>
+</div>

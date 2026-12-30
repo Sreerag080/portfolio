@@ -2,10 +2,12 @@ import { Routes } from '@angular/router';
 import { Projects } from './projects/projects';
 import { About } from './about/about';
 import { Contact } from './contact/contact';
+import { Skills } from './skills/skills';
 
 export const routes: Routes = [
-  { path: '', redirectTo: 'projects', pathMatch: 'full' },
+  { path: '', redirectTo: 'about', pathMatch: 'full' },
   { path: 'projects', component: Projects },
   { path: 'about', component: About },
   { path: 'contact', component: Contact },
+  { path: 'skills', component: Skills },
 ];
