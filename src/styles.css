@@ -7,3 +7,29 @@ main { max-width: 900px; margin: auto; padding: 48px 24px; }
 h1 { font-size: 3rem; margin: 0; }
 h1 + p { font-size: 1.25rem; color: var(--muted); margin-top: 0; }
 h2 { margin-top: 48px; }
+
+.hero { 
+  display: flex; 
+  flex-wrap: wrap-reverse; 
+  gap: 32px;
+  align-items: center; 
+  justify-content: space-between; }
+.hero img { 
+  border-radius: 50%; 
+  object-fit: cover;
+  border: 5px solid white; 
+  box-shadow: 0 10px 30px #17203333;
+  object-position: top;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(20px); }
+}
+.hero { animation: rise .7s ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::view-transition-group(*), ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important; transition: none !important;
+  }
+}

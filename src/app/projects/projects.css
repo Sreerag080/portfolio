@@ -16,3 +16,9 @@ span {
 
     button { padding: 0; border: 0; background: none; font: inherit;
   color: inherit; cursor: pointer; text-align: left; }
+
+  article { 
+    transition: transform .2s, box-shadow .2s; }
+article:hover { 
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px #17203322; }
